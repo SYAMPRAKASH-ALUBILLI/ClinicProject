@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+    <title>Clinic</title>
+
+
+    <style>
+
+        .slider {
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+
+        .slide {
+            display: inline-flex;
+            /*animation: scroll 30s linear infinite;*/
+            animation-name: scroll;
+            animation-duration: 20s;
+
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+
+        .content{
+            width: 85%;
+            background-color: aliceblue;
+            margin-left: 7%;
+        }
+        fieldset{
+            position: relative;
+            border: none;
+            border-top: 1px solid black;  
+        }
+        .img{
+            height: 130px;
+            width: 230px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .images{
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        a{
+            text-decoration: none;
+            color: #5225b5;
+            font-size: large;
+
+        }
+        .img1{
+            height:280px;
+            width: 350px;
+            background-color: white;
+            border-radius: 10px;
+        }
+    </style>
+
+
+</head>
+<body>
+    
+<header>
+    <div class="">
+        <figure>
+            <img height="60px" width="250px" src="/images/desktop_logo.webp" alt="">
+        </figure>
+        
+        <input type="text" placeholder="search here...">
+        <button class="search"><i class="fa fa-search"></i></button>
+    </div>
+    <div class="header-tools">
+        <button><i class="fa fa-map-marker"></i><a href="">Clinic Locator</a></button>
+        <button><i class="fa fa-user"></i><a href="">Sign In</a></button>
+    </div>
+<nav>
+    <div class="navmenu">
+        <i class="fa fa-home"></i><a href="Home.html">Home</a>
+        <i class="fa fa-cog"></i><a href="Services.html">Services</a>
+        <i class="fa fa-calendar"></i><a href="Bookappointment.html">Book-Appointment</a>
+        <i class="fa fa-user-md"></i><a href="Contact.html">Contact</a>
+    </div>
+</nav>
+
+</header>
+<br><br><br><br><br><br><br><br>
+<div class="main">
+    <div class="slider">
+        <div class="slide">
+            <img src="images/building.jpeg" alt="" width="1500px" height="700px">
+            <img src="images/doctors.jpeg" alt="" width="1500px" height="700px">
+            <img src="images/lab.jpeg" alt="" width="1500px" height="700px">
+
+            <img src="images/building.jpeg" alt="" width="1500px" height="700px">
+            <img src="images/doctors.jpeg" alt="" width="1500px" height="700px">
+            <img src="images/lab.jpeg" alt="" width="1500px" height="700px">
+        </div>
+    </div>
+
+
+
+    <div class="content">
+        <fieldset>
+        <legend> <h1 style="color: #5225b5;">SERVICES</h1></legend>
+        </fieldset>
+        <div class="images">
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/9177_dentalcare-icon.svg" alt=""><br><a href="Services.html#dental" style="margin-left:85px;">Dental</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/8803_diabets-icon.svg" alt=""><br><a href="Services.html#diabetics" style="margin-left:80px;">Diabates</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/2840_healthcheck-icon.svg" alt=""><br><a href="Services.html#check" style="margin-left:55px;">Health Checkups</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/899_vaccine-icon.svg" alt=""><br><a href="Services.html" style="margin-left:65px;">Vaccinations</a></img></div>
+            </div>
+            <br><br>
+            <div class="images">
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/8180_physiotherapy-icon.svg" alt=""><br><a href="Services.html#physio" style="margin-left:60px;">Physiotherapy</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/2288_sugar-icon.svg" alt=""><br><a href="Services.html#sugar" style="margin-left:85px;">Sugar</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/2141_pharmacy-icon.svg" alt="" ><br><a href="Services.html#phar" style="margin-left:75px;">Pharamcy</a></img></div>
+            <div class="img"><img width="230" height="80" src="https://www.apolloclinic.com/assets/images/services/9655_consult-icon.svg" alt="" ><br><a href="Services.html#make" style="margin-left:55px;">Make an enquiry</a></img></div>
+        </div>
+
+
+        <fieldset class="divider">
+        <legend> <h1 style="color: #5225b5;">DIAGNOSTICS</h1></legend>
+        </fieldset>
+        <div class="images">
+            <div class="img1"><img id="lab" height="250" width="350" src="https://th.bing.com/th/id/OIP.A9SFl-KNqaVIVay7v0rr1gHaE8?w=265&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt=""><a href="" style="margin-left:130px ;">Laboratory</a></img></div>
+            <div class="img1"><img id="xr" height="250" width="350" src="https://th.bing.com/th/id/OIP.XxZFybjyMugKp703lXwJKwHaFj?w=258&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt=""><a href="" style="margin-left:160px ;">X-ray</a></img></div>
+            <div class="img1"><img  height="250" width="350" src="https://th.bing.com/th/id/OIP.4mT46ydwB41j3LvE3niO4gHaE8?w=253&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><a href="" style="margin-left:140px ;">Blood Test</a></img></div>   
+        </div>
+        <br><br>
+        
+        <div class="images">
+            <div class="img1"><img id="ecg" height="250" width="350" src="https://th.bing.com/th/id/OIP.HocYyUoiGFnPd-ZqxEhSrQHaE6?w=236&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3" alt=""><a href="" style="margin-left:160px ;">ECG</a></img></div>
+            <div class="img1"><img id="tmt" height="250" width="350" src="https://th.bing.com/th/id/OIP.QXZPoBKHheN0i6m-UB175AHaFj?w=221&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><a href="" style="margin-left: 160px;">TMT</a></img></div>   
+            <div class="img1"><img id="bt" height="250" width="350" src="https://th.bing.com/th/id/OIP.4FMjwviiuDNSoIvwU89ApQHaD4?w=343&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt=""><a href="" style="margin-left:90px ;">Genetic Screening Test</a></img></div>
+            
+        </div>
+        <br><br>
+    </div>
+
+</div>
+
+<footer>
+    <div class="quick-links">
+        <h3>Quick Links</h3>
+        <a href="Home.html">Home</a>
+        <a href="Service.html">Service</a>
+        <a href="BookAppointment.html">Book-Appointment</a>
+        <a href="Contack.html">Contact</a>
+    </div>
+    <div class="quick-links">
+        <h3>Services:</h3>
+        <a href="Services.html#dental">Dental</a><a href="Services.html#diabetics">Diabetics</a><a href="Services.html#check">Health Checks</a><a href="Services.html#physio">Physiotherapy</a><a href="Services.html#sugar">Sugar</a><a href="Services.html#phar">Pharmacy</a><a href="Services.html#make">Make an enquiry</a>
+            
+    </div>
+    <div class="quick-links">
+        <h3>Diagnostics:</h3>
+        <a href="Home.html#lab">Laboratory</a><a href="Home.html#xr">X-ray</a><a href="Home.html#ecg">ECG</a><a href="Home.html#tmt">TMT</a><a href="Home.html#bt">Genetic Screening test</a>     
+    </div>
+    <div class="quick-links">
+        <h3>Designed by:</h3>
+        <h4>@RVS group</h4>
+        <a href="">Syam</a><a href="">Vasanth</a><a href="">Ratankumari</a>
+    </div>
+
+</footer>
+
+</body>
+</html>

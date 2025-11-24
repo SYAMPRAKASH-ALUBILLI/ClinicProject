@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+    <title>Clinic</title>
+
+
+</head>
+<style>
+.serv{
+    background-color: #f5f7fa;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin-left: 7%;
+    width: 85%;
+    line-height: 1.6;
+}
+fieldset{
+    border: none;
+    border-top: 2px solid #ddd;
+    margin: 40px 0 20px 0;
+    padding: 0;
+}
+legend{
+    font-size: 22px;
+    color: #5225b5;
+    font-weight: bold;
+    padding: 0 10px;
+}
+.service{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Responsive */
+    
+}
+    .img-box {
+      width: 300px;
+      display: flex;
+      flex-direction: column; /* stack image + button */
+      align-items: center;
+      img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+    }
+    p{
+      flex: 1;
+      margin-left: 150px;
+      min-width: 200px;
+      text-align: justify;
+    }
+
+
+button{
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #5225b5;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    a{
+        text-decoration: none;
+        color: white;
+    }
+}button:hover{
+    background-color: #145da0;
+}
+
+</style>
+
+<body>
+    
+<header>
+    <div class="">
+        <figure>
+            <img height="60px" width="250px" src="/images/desktop_logo.webp" alt="">
+        </figure>
+        
+        <input type="text" placeholder="search here...">
+        <button class="search"><i class="fa fa-search"></i></button>
+    </div>
+    <div class="header-tools">
+        <button><i class="fa fa-map-marker"></i><a href="">Clinic Locator</a></button>
+        <button><i class="fa fa-user"></i><a href="">Sign In</a></button>
+    </div>
+<nav>
+    <div class="navmenu">
+        <i class="fa fa-home"></i><a href="Home.html">Home</a>
+        <i class="fa fa-cog"></i><a href="Services.html">Services</a>
+        <i class="fa fa-calendar"></i><a href="BookAppointment.html">Book-Appointment</a>
+        <i class="fa fa-user-md"></i><a href="Contact.html">Contact</a>
+    </div>
+</nav>
+
+</header>
+<br><br><br><br><br><br><br><br>
+
+
+<div class="serv">
+    <h1 style="color: #5225b5;" align="center"><i class="fa fa-cog" aria-hidden="true"></i> SERVICES</h1>
+  
+  
+  <fieldset><legend id="dental">DENTAL</legend></fieldset>          
+  <div class="service">
+    
+    <div class="img-box">
+      <img src="https://media.istockphoto.com/id/1435587331/photo/group-portrait-of-two-people-woman-dentist-making-treatment-in-modern-clinic-for-man-medical.jpg?s=2048x2048&w=is&k=20&c=tg_BjdEZSy88FU5QI40woyYAlf98ddy4CnEwz5eiic8=">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      Dentistry, also known as dental medicine and oral medicine is the branch of medicine focused on the teeth, gums, and mouth. It consists of the study, diagnosis, prevention, and treatment of diseases, disorders, and conditions of the mouth, most commonly focused on dentition (development and arrangement of teeth) as well as the oral mucosa. Dentistry may also encompass other aspects of the craniofacial complex including the temporomandibular joint. The practitioner is called a dentist. The history of dentistry is almost as ancient as the history of humanity and civilization, with the earliest evidence dating from 7000 BC to 5500 BC. Dentistry is thought to have been the first specialization in medicine which has gone on to develop its own accredited degree with its own specializations. Dentistry is often also understood to subsume the now largely defunct medical specialty of stomatology (the study of the mouth and its disorders and diseases) for which reason the two terms are used interchangeably in certain regions. However, some specialties such as oral and maxillofacial surgery (facial reconstruction) may require both medical and dental degrees to accomplish. In European history, dentistry is considered to have stemmed from the trade of barber surgeons.
+    </p>
+  </div>
+
+  <!-- Diabetes -->
+  <fieldset><legend id="diabetics">DIABETICS</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://images.pexels.com/photos/7653329/pexels-photo-7653329.jpeg">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      Diabetes mellitus, commonly known as diabetes, is a group of common endocrine diseases characterized by sustained high blood sugar levels. Diabetes is due to either the pancreas not producing enough of the hormone insulin, or the cells of the body becoming unresponsive to insulin's effects. Classic symptoms include the three Ps: polydipsia (excessive thirst), polyuria (excessive urination), polyphagia (excessive hunger), weight loss, and blurred vision. The major types of diabetes are type 1 and type 2. The most common treatment for type 1 is insulin replacement therapy (insulin injections), while anti-diabetic medications (such as metformin and semaglutide) and lifestyle modifications can be used to manage type 2. Gestational diabetes, a form that sometimes arises during pregnancy, normally resolves shortly after delivery. Type 1 diabetes is an autoimmune condition where the body's immune system attacks the beta cells in the pancreas, preventing the production of insulin. This condition is typically present from birth or develops early in life. Type 2 diabetes occurs when the body becomes resistant to insulin, meaning the cells do not respond effectively to it, and thus, glucose remains in the bloodstream instead of being absorbed by the cells.
+    </p>
+  </div>
+
+  <!-- Health Checks -->
+  <fieldset><legend id="check">HEALTH CHECKS</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://images.pexels.com/photos/7659565/pexels-photo-7659565.jpeg">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      Health Check was a certification program operated by the Heart and Stroke Foundation of Canada. First established in 1999, the program allowed food products that met predetermined nutritional guidelines to be marketed using a Health Check seal, identifying the product as being endorsed by the Heart and Stroke Foundation. Distributors and restaurants were required to pay a fee to the Heart and Stroke Foundation to license the logo. Health Check was a certification program operated by the Heart and Stroke Foundation of Canada. First established in 1999, the program allowed food products that met predetermined nutritional guidelines to be marketed using a Health Check seal, identifying the product as being endorsed by the Heart and Stroke Foundation. Distributors and restaurants were required to pay a fee to the Heart and Stroke Foundation to license the logo. The Health Check program was discontinued in 2014; the program had been criticized by University of Ottawa professor Yoni Freedhoff for endorsing products with high sugar and sodium contents as purportedly being healthy options.
+    </p>
+  </div>
+
+  <!-- Physiotherapy -->
+  <fieldset><legend id="physio">PHYSIOTHERAPY</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://media.istockphoto.com/id/1079107724/photo/patient-at-the-physiotherapy-doing-physical-exercises-with-his-therapist.jpg?s=1024x1024&w=is&k=20&c=8QhJjh-K6oJvD6P43159yDd0upw3fA7FP3BYFUjgfEA=">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      Physical therapy (PT), also known as physiotherapy, is a healthcare profession, as well as the care provided by physical therapists who promote, maintain, or restore health through patient education, physical intervention, disease prevention, and health promotion. Physical therapist is the term used for such professionals in the United States, and physiotherapist is the term used in many other countries. The career has many specialties including musculoskeletal, orthopedics, cardiopulmonary, neurology, endocrinology, sports medicine, geriatrics, pediatrics, women's health, wound care and electromyography. PTs practice in many settings, both public and private. In addition to clinical practice, other aspects of physical therapy practice include research, education, consultation, and health administration. 
+    </p>
+  </div>
+
+  <!-- Sugar -->
+  <fieldset><legend id="sugar">SUGAR</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://images.pexels.com/photos/6941103/pexels-photo-6941103.jpeg">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      There isn't a single "sugar clinic" that is the subject of a dedicated Wikipedia entry; however, Apollo Sugar Clinics is a prominent Indian diabetes and endocrine clinic chain, and its existence is documented on platforms like Bharatpedia and Wikidata. Other Wikipedia pages discuss broader topics related to diabetes, such as blood glucose monitoring, diabetes management, hypoglycemia, and the epidemiology of diabetes, which are relevant to the work of such clinics. Diabetes mellitus, commonly known as diabetes, is a group of common endocrine diseases characterized by sustained high blood sugar levels. Diabetes is due to either the pancreas not producing enough of the hormone insulin, or the cells of the body becoming unresponsive to insulin's effects. Classic symptoms include the three Ps: polydipsia (excessive thirst), polyuria (excessive urination), polyphagia (excessive hunger), weight loss, and blurred vision. If left untreated, the disease can lead to various health complications, including disorders of the cardiovascular system, eye, kidney, and nerves. Diabetes accounts for approximately 4.2 million deaths every year, with an estimated 1.5 million caused by either untreated or poorly treated diabetes.
+    </p>
+  </div>
+
+  <!-- Pharmacy -->
+  <fieldset><legend id="phar">PHARMACY</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://media.istockphoto.com/id/1036131880/photo/efficient-pharmacy-operations-thanks-to-teamwork.jpg?s=1024x1024&w=is&k=20&c=7Dr9lTTgnFcuRyR7uEdJvEuMMmsZWJkBmgTcnXdEBWA=">
+      <button><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      Clinical pharmacy is the branch of pharmacy in which clinical pharmacists provide direct patient care that optimizes the use of medication and promotes health, wellness, and disease prevention. Clinical pharmacists care for patients in all health care settings but the clinical pharmacy movement initially began inside hospitals and clinics. Clinical pharmacists often work in collaboration with physicians, physician assistants, nurse practitioners, and other healthcare professionals. Clinical pharmacy is the branch of pharmacy in which clinical pharmacists provide direct patient care that optimizes the use of medication and promotes health, wellness, and disease prevention. Clinical pharmacists care for patients in all health care settings but the clinical pharmacy movement initially began inside hospitals and clinics. Clinical pharmacists often work in collaboration with physicians, physician assistants, nurse practitioners, and other healthcare professionals. Clinical pharmacists can enter into a formal collaborative practice agreement with another healthcare provider, generally one or more physicians, that allows pharmacists to prescribe medications and order laboratory tests.
+    </p>
+  </div>
+
+  <!-- Enquiry -->
+  <fieldset><legend id="make">MAKE AN ENQUIRY</legend></fieldset>
+  <div class="service">
+    <div class="img-box">
+      <img src="https://media.istockphoto.com/id/2154939758/photo/receptionist-talking-with-patients-standing-at-admission-desk-in-hospital.jpg?s=1024x1024&w=is&k=20&c=Bbo8nzUDxQI-1-UpR0nehVxdyscYDQhHD4xqrCNZboI=">
+      <button style="margin-bottom: 10px;"><a href="Book-appointment.html">Book Appointment</a></button>
+    </div>
+    <p >
+      A clinic (or outpatient clinic or ambulatory care clinic) is a health facility that is primarily focused on the care of outpatients. Clinics can be privately operated or publicly managed and funded. They typically cover the primary care needs of populations in local communities, in contrast to larger hospitals which offer more specialized treatments and admit inpatients for overnight stay. Most commonly, the English word clinic refers to a general practice, run by one or more general practitioners offering small therapeutic treatments, but it can also mean a specialist clinic. Some clinics retain the name "clinic" even while growing into institutions as large as major hospitals or becoming associated with a hospital or medical school.
+    </p>
+  </div>
+        </div>
+
+
+
+
+<footer>
+    <div class="quick-links">
+        <h3>Quick Links</h3>
+        <a href="Home.html">Home</a>
+        <a href="Service.html">Service</a>
+        <a href="BookAppointment.html">Book-Appointment</a>
+        <a href="Contack.html">Contact</a>
+    </div>
+    <div class="quick-links">
+        <h3>Services:</h3>
+        <a href="Services.html#dental">Dental</a><a href="Services.html#diabetics">Diabetics</a><a href="Services.html#check">Health Checks</a><a href="Services.html#physio">Physiotherapy</a><a href="Services.html#sugar">Sugar</a><a href="Services.html#phar">Pharmacy</a><a href="Services.html#make">Make an enquiry</a>
+            
+    </div>
+    <div class="quick-links">
+        <h3>Diagnostics:</h3>
+        <a href="Home.html#lab">Laboratory</a><a href="Home.html#xr">X-ray</a><a href="Home.html#ecg">ECG</a><a href="Home.html#tmt">TMT</a><a href="Home.html#bt">Genetic Screening test</a>     
+    </div>
+    <div class="quick-links">
+        <h3>Designed by:</h3>
+        <h4>@RVS group</h4>
+        <a href="">Syam</a><a href="">Vasanth</a><a href="">Ratankumari</a>
+    </div>
+
+</footer>
+
+</body>
+</html>
