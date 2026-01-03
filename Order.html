@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+    <title>Clinic</title>
+    <style>
+        .container {
+        width: 500px;
+        height:600px;
+        margin-left: 500px;
+        /* padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
+        }
+        h1 { text-align: center; margin-bottom: 18px; color: #5225b5; }
+        label { font-weight: 600; }
+        span{color:red ;}
+        input, textarea, select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        }
+        button {
+        padding: 10px 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        }
+        .resetBtn {
+        background: #ddd;
+        }
+        .resetBtn:active, .resetBtn:hover{
+            background-color: #5225b5;
+            color: white;
+        }
+        .submitBtn {
+        background: #5225b5;
+        color: white;
+        }
+        .msgBox {
+        display: none;
+        margin-top: 150px;
+        padding: 12px;
+        color: #5225b5;
+        border-radius: 5px;
+        text-align: center;
+        font-weight: bold;
+        font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    
+<header>
+    <div class="">
+        <figure>
+            <img height="60px" width="250px" src="/images/desktop_logo.webp" alt="">
+        </figure>
+        
+        <input type="text" placeholder="search here...">
+        <button class="search"><i class="fa fa-search"></i></button>
+    </div>
+    <div class="header-tools">
+        <button><i class="fa fa-map-marker"></i><a href="">Clinic Locator</a></button>
+        <button><i class="fa fa-user"></i><a href="">Sign In</a></button>
+    </div>
+<nav>
+    <div class="navmenu">
+        <div><i class="fa fa-home"></i><a href="Home.html">Home</a></div>
+        <div><i class="fa fa-cog"></i><a href="Services.html">Services</a></div>
+        <div><i class="fa fa-calendar"></i><a href="BookAppointment.html">Book-Appointment</a></div>
+        <div> <i class="fa-solid fa-pills"></i><a href="Order.html">Order medicine</a> </div>
+        <div><i class="fa fa-user-md"></i><a href="Contact.html">Contact</a></div>
+    </div>
+</nav>
+
+</header>
+<br><br><br><br><br><br><br><br>
+<div>
+    <img src="images/medicine.jpg"  height="800px" width="1520px" alt="">
+</div>
+
+
+<div class="container">
+    <h1>Order Medicines</h1>
+
+
+    <form id="medicineForm" enctype="multipart/form-data">
+
+        <label>Customer Name</label>
+        <input type="text" name="customerName" required>
+
+        <label>Describe Medicines</label>
+        <textarea name="medicines"></textarea>
+
+        <label>Upload Prescription</label>
+        <input type="file" name="prescription" accept="image/*" required>
+
+        <label>Address</label>
+        <textarea name="address" required></textarea>
+
+        <label>Payment Method</label>
+        <select name="payment" required>
+            <option value="">Select</option>
+            <option>Cash on Delivery</option>
+            <option>UPI</option>
+            <option>Card</option>
+        </select>
+
+        <button type="submit">Place Order</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</div>
+
+<footer>
+    <div class="quick-links">
+        <h3>Quick Links</h3>
+        <a href="Home.html">Home</a>
+        <a href="Services.html">Service</a>
+        <a href="BookAppointment.html">Book-Appointment</a>
+        <a href="Order.html">Order Medicine</a>
+        <a href="Contact.html">Contact</a>
+    </div>
+    <div class="quick-links">
+        <h3>Services:</h3>
+        <a href="Services.html#dental">Dental</a><a href="Services.html#diabetics">Diabetics</a><a href="Services.html#check">Health Checks</a><a href="Services.html#physio">Physiotherapy</a><a href="Services.html#sugar">Sugar</a><a href="Services.html#phar">Pharmacy</a><a href="Services.html#make">Make an enquiry</a>
+            
+    </div>
+    <div class="quick-links">
+        <h3>Diagnostics:</h3>
+        <a href="Home.html#lab">Laboratory</a><a href="Home.html#xr">X-ray</a><a href="Home.html#ecg">ECG</a><a href="Home.html#tmt">TMT</a><a href="Home.html#bt">Genetic Screening test</a>     
+    </div>
+
+</footer>
+
+</body>
+</html>

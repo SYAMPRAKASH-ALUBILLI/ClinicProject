@@ -49,6 +49,22 @@ legend{
         object-fit: cover;
         border-radius: 8px;
       }
+      button{
+          padding: 10px;
+          margin-top: 10px;
+          background-color: #5225b5;
+          border: none;
+          border-radius: 8px;
+          font-size: 15px;
+          cursor: pointer;
+          transition: 0.3s ease;
+          a{
+              text-decoration: none;
+              color: white;
+          }
+      }button:hover{
+          background-color: #145da0;
+      }
     }
     p{
       flex: 1;
@@ -56,24 +72,6 @@ legend{
       min-width: 200px;
       text-align: justify;
     }
-
-
-button{
-    padding: 10px;
-    margin-top: 10px;
-    background-color: #5225b5;
-    border: none;
-    border-radius: 8px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s ease;
-    a{
-        text-decoration: none;
-        color: white;
-    }
-}button:hover{
-    background-color: #145da0;
-}
 
 </style>
 
@@ -94,10 +92,11 @@ button{
     </div>
 <nav>
     <div class="navmenu">
-        <i class="fa fa-home"></i><a href="Home.html">Home</a>
-        <i class="fa fa-cog"></i><a href="Services.html">Services</a>
-        <i class="fa fa-calendar"></i><a href="BookAppointment.html">Book-Appointment</a>
-        <i class="fa fa-user-md"></i><a href="Contact.html">Contact</a>
+        <div><i class="fa fa-home"></i><a href="Home.html">Home</a></div>
+        <div><i class="fa fa-cog"></i><a href="Services.html">Services</a></div>
+        <div><i class="fa fa-calendar"></i><a href="BookAppointment.html">Book-Appointment</a></div>
+        <div> <i class="fa-solid fa-pills"></i><a href="Order.html">Order medicine</a> </div>
+        <div><i class="fa fa-user-md"></i><a href="Contact.html">Contact</a></div>
     </div>
 </nav>
 
@@ -201,9 +200,10 @@ button{
     <div class="quick-links">
         <h3>Quick Links</h3>
         <a href="Home.html">Home</a>
-        <a href="Service.html">Service</a>
+        <a href="Services.html">Service</a>
         <a href="BookAppointment.html">Book-Appointment</a>
-        <a href="Contack.html">Contact</a>
+        <a href="Order.html">Order Medicine</a>
+        <a href="Contact.html">Contact</a>
     </div>
     <div class="quick-links">
         <h3>Services:</h3>
@@ -213,11 +213,6 @@ button{
     <div class="quick-links">
         <h3>Diagnostics:</h3>
         <a href="Home.html#lab">Laboratory</a><a href="Home.html#xr">X-ray</a><a href="Home.html#ecg">ECG</a><a href="Home.html#tmt">TMT</a><a href="Home.html#bt">Genetic Screening test</a>     
-    </div>
-    <div class="quick-links">
-        <h3>Designed by:</h3>
-        <h4>@RVS group</h4>
-        <a href="">Syam</a><a href="">Vasanth</a><a href="">Ratankumari</a>
     </div>
 
 </footer>

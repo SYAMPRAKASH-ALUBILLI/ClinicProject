@@ -61,8 +61,7 @@ header{
         margin-left: 0px;
         font-size:medium;
         }
-
-    }
+}
     nav{
     background-color: #5225b5;
     position: absolute;
@@ -75,9 +74,13 @@ header{
         color: white;
     }
     .navmenu{
-        margin-left: 400px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        margin-left: 300px;
+        margin-right: 300px;
+        }
     }
-}
 
 
 
